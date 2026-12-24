@@ -2,7 +2,7 @@
 ## 🚀 Project Overview
   I aim to increase my income by 5% within a year through dropshipping the Indonesian snack "seblak" on Tokopedia. 
   This project analyses the distribution and outliers of seblak's data (like price, quantity sold, and rating) through statistical data (like mean, median, standard deviation, 
-  skewness, cofnidence interval and kurtosis), hypothesis testing, and Spearman's correlation to gain insight on the potential of the "Seblak" market and the income that can be obtained from dropshipping "Seblak".
+  skewness, confidence interval and kurtosis), hypothesis testing, and Spearman's correlation to gain insight on the potential of the "Seblak" market and the income that can be obtained from dropshipping "Seblak".
 
 ## 📂 Dataset
   - Name: Seblak (on Tokopedia)
@@ -19,7 +19,7 @@
   3. Inferential Statistics: Two-Sample Independent Test (hypothesis testing) for store location analysis
 
 ## 📌 Key Insights & Deliverables
-  - Sales Distrubution analysis using skewness, kurtosis, standard deviation, and central tendency measurements
+  - Sales Distribution analysis using skewness, kurtosis, standard deviation, and central tendency measurements
   - Correlation between Product Price and Quantity Sold
   - Confidence Interval for insight on potential earnings
   - Location analysis using Two-Sample Independent Test (hypothesis testing)
